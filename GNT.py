@@ -61,7 +61,7 @@ def main():
             if not target:
                 continue
         try:
-            console.show_activity("Đang tìm RCU…")
+            console.show_activity()
             units = discover(target)
             message = "Không có phản hồi."
         except (OSError, ValueError) as err:
